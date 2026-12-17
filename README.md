@@ -1,4 +1,10 @@
-# Experiment No. 2 — Cloud Storage Creation (S3) and Launching an EC2 Instance in AWS
+# EX NO : 2  
+
+# Cloud Storage Creation (S3) and Launching an EC2 Instance in AWS
+
+# Name : ANTONY ABISHEK K 
+
+# REG NO : 21222340009
 
 ## Aim
 To create an Amazon S3 bucket for cloud storage and launch a virtual machine using Amazon EC2 in the AWS Management Console.
